@@ -1,0 +1,19 @@
+# Credenciales y configuración local
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Bases y exportaciones de datos
+*.bak
+*.mdf
+*.ndf
+*.ldf
+*.csv
+*.xlsx
+*.zip
+# Documentación de entrega y archivos del editor
+*.pdf
+.vscode/
+.idea/
+.DS_Store
